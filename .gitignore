@@ -1,0 +1,19 @@
+# Ignore Datasets (Too large)
+dataset_1k/
+dataset_full/
+archive.zip
+
+# Ignore ALL outputs
+outputs/
+output1/
+
+# Ignore large model files
+models/
+*.h5
+*.keras
+
+# Python cache & Environment
+__pycache__/
+*.pyc
+venv/
+.env
